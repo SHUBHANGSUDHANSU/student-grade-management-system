@@ -7,6 +7,9 @@ A project demonstrating core DSA concepts with **three interfaces**:
 
 React Web UI now persists student data in browser `localStorage`, so added/updated records remain after refresh.
 
+## Live Website
+- Vercel: [https://frontend-delta-one-rzvmdas42n.vercel.app](https://frontend-delta-one-rzvmdas42n.vercel.app)
+
 ## DSA Concepts Implemented
 - **Array + Hash Map**: `list[dict]` student storage
 - **Bubble Sort (manual)**: ascending/descending ranking by average, no built-in sort
