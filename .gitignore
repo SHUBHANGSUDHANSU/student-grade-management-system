@@ -1,0 +1,7 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# React frontend artifacts
+frontend/node_modules/
+frontend/dist/
