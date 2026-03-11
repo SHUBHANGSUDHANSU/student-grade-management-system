@@ -173,6 +173,59 @@ export default function App() {
         <div className="status-pill">{status}</div>
       </header>
 
+      <section className="panel explanation-card">
+        <div className="explanation-head">
+          <h2>Project Explanation</h2>
+          <p>
+            This application manages student records using a list of objects. Every feature is tied to a
+            core DSA concept so you can understand how data is stored, searched, sorted, and analyzed.
+          </p>
+        </div>
+
+        <div className="explanation-grid">
+          <article className="explanation-item">
+            <h3>Data Storage</h3>
+            <p>
+              Students are stored as array records with fields: <code>id</code>, <code>name</code>,{' '}
+              <code>marks</code>, <code>average</code>, and <code>grade</code>.
+            </p>
+          </article>
+
+          <article className="explanation-item">
+            <h3>Sorting</h3>
+            <p>
+              Ranking uses manual Bubble Sort in ascending or descending order, and the latest swap steps
+              are shown for learning.
+            </p>
+          </article>
+
+          <article className="explanation-item">
+            <h3>Searching</h3>
+            <p>
+              Name lookup uses Linear Search (partial match). Average lookup uses Binary Search after sorting.
+            </p>
+          </article>
+
+          <article className="explanation-item">
+            <h3>Statistics</h3>
+            <p>
+              Class statistics are computed in one pass: total count, class average, highest/lowest scorer,
+              and grade distribution.
+            </p>
+          </article>
+        </div>
+
+        <div className="complexity-box">
+          <h3>Time Complexity Summary</h3>
+          <ul className="complexity-list">
+            <li>Bubble Sort: O(n^2) time, O(1) swap space</li>
+            <li>Linear Search (by name): O(n)</li>
+            <li>Binary Search (by average): O(log n) after sorting</li>
+            <li>Single-pass Statistics: O(n)</li>
+          </ul>
+        </div>
+      </section>
+
       <main className="layout-grid">
         <aside className="panel sidebar-card">
           <h2>Actions</h2>

@@ -84,6 +84,77 @@ h1 {
   gap: 18px;
 }
 
+.explanation-card {
+  margin-top: 18px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: card-rise 620ms ease-out;
+}
+
+.explanation-head h2 {
+  margin: 0;
+}
+
+.explanation-head p {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.explanation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.explanation-item {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #d2deea;
+  background: #f8fcff;
+}
+
+.explanation-item h3 {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.explanation-item p {
+  margin: 6px 0 0;
+  color: #33485e;
+  font-size: 0.87rem;
+  line-height: 1.45;
+}
+
+.explanation-item code {
+  font-family: 'IBM Plex Mono', monospace;
+  color: #1a4e70;
+  font-size: 0.8rem;
+}
+
+.complexity-box {
+  border: 1px dashed #bfd0de;
+  border-radius: 12px;
+  padding: 12px;
+  background: #fbfdff;
+}
+
+.complexity-box h3 {
+  margin: 0 0 6px;
+  font-size: 0.92rem;
+}
+
+.complexity-list {
+  margin: 0;
+  padding-left: 18px;
+  color: #34485d;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
 .panel {
   border-radius: 20px;
   background: var(--panel);
@@ -383,6 +454,10 @@ tbody tr:hover {
 
   .grade-row {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .explanation-grid {
+    grid-template-columns: 1fr;
   }
 }
 
